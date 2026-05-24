@@ -1,0 +1,29 @@
+=== Cache Oracle - Phase 1 ===
+
+COLD (ns/access)     WARM (ns/access)    
+----------------     ----------------    
+134                  51                  
+132                  52                  
+135                  52                  
+132                  50                  
+131                  54                  
+132                  54                  
+134                  57                  
+131                  53                  
+137                  51                  
+137                  55                  
+134                  56                  
+136                  54                  
+133                  55                  
+136                  53                  
+137                  56                  
+131                  54                  
+132                  54                  
+134                  56                  
+133                  57                  
+136                  54                  
+
+=== Results over 500 iterations ===
+Average COLD: 134 ns/access
+Average WARM: 53 ns/access
+Ratio: 2.5x
